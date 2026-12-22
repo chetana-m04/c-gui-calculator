@@ -25,3 +25,4 @@ gcc main.c -o calculator -lraylib -lm -lpthread -ldl -lrt -lX11
 gcc main.c -o calculator.exe -lraylib -lopengl32 -lgdi32 -lwinmm
 ./calculator.exe
 \`\`\`
+https://raysan5.itch.io/raylib/download/eyJpZCI6ODUzMzEsImV4cGlyZXMiOjE3OTc5NjM4MTN9.WIdwYOmKLFveiL9PYl7jas1fHqw%3D
