@@ -1,3 +1,4 @@
+![Uploading Screenshot .png…]()
 # C-Calc: Interactive GUI Calculator in C
 
 A modern, dark-mode desktop calculator built from scratch in **C** using the **Raylib** graphics library.
